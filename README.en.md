@@ -6,6 +6,18 @@ A structured daily-brief generator for tech, capital markets, and geopolitics: f
 
 Use it as an [Agent Skill](https://github.com/anthropics/skills) (Claude Code or any compatible agent runtime), or run it as a plain command-line tool.
 
+## Sample brief
+
+[![First page of the fictional News Agent evening brief](examples/brief.sample.page-1.png)](examples/brief.sample.pdf)
+
+[Read the three-page sample (PDF)](examples/brief.sample.pdf) · [View the input JSON](examples/brief.sample.json)
+
+The sample uses fictional events and prices to show how the finished brief reads. In the market snapshot, an index with complete source details gets a value. A second example with missing details is marked unavailable.
+
+## How I built this
+
+I wanted a daily brief I could read as a PDF. I used AI coding tools to implement the idea and tried the product myself before sharing it.
+
 ## What it is / isn't
 
 - **Is**: an "HTML template + structured JSON fill + Playwright PDF export" daily-brief pipeline, plus a skill document that has the agent generate the structured content itself
