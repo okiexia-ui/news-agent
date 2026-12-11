@@ -6,6 +6,18 @@
 
 作为 [Agent Skill](https://github.com/anthropics/skills) 使用（Claude Code / 其他兼容 agent runtime），也可以单独当命令行工具用。
 
+## 日报示例
+
+[![新闻侠虚构晚报示例第一页](examples/brief.sample.page-1.png)](examples/brief.sample.pdf)
+
+[阅读三页示例 PDF](examples/brief.sample.pdf) · [查看输入 JSON](examples/brief.sample.json)
+
+本例使用虚构事件与行情展示成品版式。最后一页的市场仪表盘列出一项来源资料完整的示例指数，另一项因资料缺失显示为「暂无数据」。
+
+## 我是怎么做的
+
+我想把每日简报做成自己能直接阅读的 PDF，于是用 AI 编程工具实现了这个想法。分享前，我先自己试用。
+
 ## 这是什么 / 不是什么
 
 - **是**：一套"HTML 模板 + 结构化 JSON 填充 + Playwright 导出 PDF"的日报生成 pipeline，配合一份让 agent 自己生成结构化内容的 skill 说明
